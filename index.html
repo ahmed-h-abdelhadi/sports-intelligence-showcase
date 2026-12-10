@@ -75,7 +75,7 @@ footer{padding:30px 5vw;color:var(--mut);font-size:14px;border-top:1px solid var
 <h3>Phase known cost</h3><div id="pcost"></div>
 <h3>Phase tokens</h3>
 <div class="legend"><span><b class="b0"></b>Input</span><span><b class="b1"></b>Output</span><span><b class="b2"></b>Cache read</span><span><b class="b3"></b>Cache write</span></div>
-<p class="muted">Token coverage counts all recorded execution rows, including local checks. Cost coverage counts model-estimate records only. The denominators can differ.</p>
+<p class="muted">Cost and token coverage use the same cohort of recorded model executions. Local metadata checks are excluded. Each measure counts only available values within that cohort.</p>
 <div id="ptok"></div>
 <h3>Duration and human availability</h3><div class="grid" id="pdur"></div>
 <h3>Public data freshness</h3><div class="card" id="fresh">Loading showcase.json…</div></section>
