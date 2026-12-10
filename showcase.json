@@ -1,5 +1,5 @@
 {
-  "content_sha256": "4e947d54aa2c29441a5f6ea73df6088ebf943263f887eb02b28094f29591a2f1",
+  "content_sha256": "600f5973b433bdc01c16adb608b312eee4bd6876389446bb27a0a8f572068304",
   "data": {
     "actual_billed_micro_usd": null,
     "additional_paid_purchases_micro_usd": 0,
@@ -41,7 +41,7 @@
     "elapsed_project_days": null,
     "human_minutes": null,
     "infrastructure_micro_usd": null,
-    "known_estimated_micro_usd": 1243711,
+    "known_estimated_micro_usd": 1281954,
     "latest_development_release": "MVDO-01",
     "latest_product_release": null,
     "phases": [
@@ -139,34 +139,34 @@
         }
       },
       {
-        "estimated_micro_usd": 166461,
+        "estimated_micro_usd": 204704,
         "label": "Showcase development",
-        "measured_estimates": 5,
-        "observations": 5,
-        "recorded_execution_seconds": 97.828,
+        "measured_estimates": 6,
+        "observations": 6,
+        "recorded_execution_seconds": 114.937,
         "token_coverage": {
           "cache_read_tokens": [
-            5,
-            5
+            6,
+            6
           ],
           "cache_write_tokens": [
-            5,
-            5
+            6,
+            6
           ],
           "input_tokens": [
-            5,
-            5
+            6,
+            6
           ],
           "output_tokens": [
-            5,
-            5
+            6,
+            6
           ]
         },
         "tokens": {
           "cache_read_tokens": 1739,
-          "cache_write_tokens": 15757,
-          "input_tokens": 22,
-          "output_tokens": 14699
+          "cache_write_tokens": 21139,
+          "input_tokens": 26,
+          "output_tokens": 17177
         }
       }
     ],
@@ -215,6 +215,6 @@
     "verified_development_releases": 1,
     "verified_full_requirements": null
   },
-  "synced_at": "2026-12-10T12:41:02+00:00",
+  "synced_at": "2026-12-10T12:43:14+00:00",
   "synchronization_status": "local_preview"
 }
