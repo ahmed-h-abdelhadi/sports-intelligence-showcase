@@ -102,12 +102,13 @@ function has(v){return v!==null&&v!==undefined&&v!==""}
 function usd(m){return has(m)&&isFinite(m)?"$"+(m/1e6).toFixed(4):NR}
 function num(n){return has(n)&&isFinite(n)?Number(n).toLocaleString("en-US"):NR}
 function card(t,s,p,cls){var c=el("div","card");c.appendChild(el("span","tag "+(cls||""),s));c.appendChild(el("h3",null,t));c.appendChild(el("p",null,p));return c}
-[["Match understanding","Envisioned","Reconstruct rallies, points and score from ordinary match recordings."],["Ball and player tracking","Under investigation","Follow play over time and flag what the camera cannot see."],["Technique analysis","Envisioned","Review movement, positioning and stroke patterns from repeatable recordings."],["Tactical insights","Envisioned","Understand shot choices, court coverage and recurring patterns."],["3D and movement analysis","Envisioned","Explore spatial and biomechanical measurements where the footage supports them."],["Personalized coaching","Envisioned","Turn verified observations into focused practice and track progress over time."]].forEach(function(c){$("caps").appendChild(card(c[0],c[1],c[2],"s-"+c[1].split(" ")[0]))});
-["Establish representative recording and evaluation baselines","Validate what can be measured reliably from ordinary footage","Prototype the highest-value recording-to-insight workflow"].forEach(function(t){$("road").appendChild(el("li",null,t))});
-[["Claude Code","Used","Specialized AI development work"],["n8n","Used","Coordinates scoped development tasks"],["GitHub","Used","Versions artifacts and runs verification"],["Deterministic tools","Used","Reproducible checks and accounting"],["A11 Actions and Flows","Evaluated","Explored for reusable execution"],["Sports computer vision","Planned","Evaluate tracking and reconstruction feasibility"]].forEach(function(c){$("tech").appendChild(card(c[0],c[1],c[2],c[1]=="Planned"?"s-Planned":""))});
 function kpi(l,v){var c=el("div","card");c.appendChild(el("div","k",v));c.appendChild(el("div","kl",l));$("kpis").appendChild(c)}
 function render(env){
 var d=env.data||{};
+(d.capabilities||[]).forEach(function(c){$("caps").appendChild(card(c[0],c[1],c[2],"s-"+c[1].split(" ")[0]))});
+(d.roadmap||[]).forEach(function(t){$("road").appendChild(el("li",null,t))});
+(d.technologies||[]).forEach(function(c){$("tech").appendChild(card(c[0],c[1],c[2],c[1]=="Planned"?"s-Planned":""))});
+
 kpi("Known estimated cost (partial coverage)",usd(d.known_estimated_micro_usd));
 kpi("Actual billed",usd(d.actual_billed_micro_usd));
 kpi("Additional paid purchases",usd(d.additional_paid_purchases_micro_usd));

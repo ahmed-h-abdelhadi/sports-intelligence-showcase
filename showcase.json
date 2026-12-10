@@ -1,5 +1,5 @@
 {
-  "content_sha256": "b4d7e916dabc820d6fabe70784a6ff563551ba5ecaa82b788e5b3b8b897adfb7",
+  "content_sha256": "4e947d54aa2c29441a5f6ea73df6088ebf943263f887eb02b28094f29591a2f1",
   "data": {
     "actual_billed_micro_usd": null,
     "additional_paid_purchases_micro_usd": 0,
@@ -215,6 +215,6 @@
     "verified_development_releases": 1,
     "verified_full_requirements": null
   },
-  "synced_at": "2026-12-10T12:40:05+00:00",
+  "synced_at": "2026-12-10T12:41:02+00:00",
   "synchronization_status": "local_preview"
 }
