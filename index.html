@@ -62,7 +62,7 @@ footer{padding:30px 5vw;color:var(--mut);font-size:14px;border-top:1px solid var
 
 <section id="capabilities"><h2>Capabilities</h2>
 <p class="lede">Status shows maturity of intent. None of these is delivered; development foundations are separate from sports capability.</p>
-<p class="muted">Maturity guide: Envisioned ? Under investigation ? Experimental ? Validated ? In development ? Released.</p>
+<p class="muted">Current stages: Envisioned &middot; Under investigation. Future stages: Experimental &middot; Validated &middot; In development &middot; Released.</p>
 <div class="grid" id="caps"></div>
 <h3>Roadmap</h3><ol class="steps" id="road"></ol></section>
 
@@ -75,6 +75,7 @@ footer{padding:30px 5vw;color:var(--mut);font-size:14px;border-top:1px solid var
 <h3>Phase known cost</h3><div id="pcost"></div>
 <h3>Phase tokens</h3>
 <div class="legend"><span><b class="b0"></b>Input</span><span><b class="b1"></b>Output</span><span><b class="b2"></b>Cache read</span><span><b class="b3"></b>Cache write</span></div>
+<p class="muted">Token coverage counts all recorded execution rows, including local checks. Cost coverage counts model-estimate records only. The denominators can differ.</p>
 <div id="ptok"></div>
 <h3>Duration and human availability</h3><div class="grid" id="pdur"></div>
 <h3>Public data freshness</h3><div class="card" id="fresh">Loading showcase.json…</div></section>
@@ -123,12 +124,12 @@ var mx=Math.max.apply(null,ph.map(function(p){return p.estimated_micro_usd||0}).
 var tm=Math.max.apply(null,ph.map(function(p){var t=p.tokens||{};return(t.input_tokens||0)+(t.output_tokens||0)+(t.cache_read_tokens||0)+(t.cache_write_tokens||0)}).concat([1]));
 if(!ph.length){$("pcost").appendChild(el("p",null,"No phase data available."))}
 ph.forEach(function(p){
-var r=el("div");r.appendChild(el("div","kl",(p.label||"Phase")+" — "+usd(p.estimated_micro_usd)+" ("+num(p.measured_estimates)+" measured estimates, "+num(p.observations)+" observations)"));
+var r=el("div");r.appendChild(el("div","kl",(p.label||"Phase")+" — "+usd(p.estimated_micro_usd)+" ("+num(p.measured_estimates)+" measured estimates, "+num(p.observations)+" model-estimate records)"));
 var b=el("div","bar");b.setAttribute("role","img");b.setAttribute("aria-label",(p.label||"Phase")+" known cost "+usd(p.estimated_micro_usd));
 var s=el("span","b0");s.style.width=Math.max(1,(p.estimated_micro_usd||0)/mx*100)+"%";b.appendChild(s);r.appendChild(b);$("pcost").appendChild(r);
 var t=p.tokens||{},cv=p.token_coverage||{};var q=el("div");
 var ks=["input_tokens","output_tokens","cache_read_tokens","cache_write_tokens"];
-q.appendChild(el("div","kl",(p.label||"Phase")+" — "+ks.map(function(k){return k.replace("_tokens","").replace("_"," ")+" "+num(t[k])+(cv[k]?" ("+cv[k][0]+"/"+cv[k][1]+" covered)":"")}).join(", ")));
+q.appendChild(el("div","kl",(p.label||"Phase")+" — "+ks.map(function(k){return k.replace("_tokens","").replace("_"," ")+" "+num(t[k])+(cv[k]?" ("+cv[k][0]+"/"+cv[k][1]+" execution records measured)":"")}).join(", ")));
 var tb=el("div","bar");tb.setAttribute("role","img");tb.setAttribute("aria-label",(p.label||"Phase")+" token mix");
 ks.forEach(function(k,i){var x=el("span","b"+i);x.style.width=((t[k]||0)/tm*100)+"%";tb.appendChild(x)});
 q.appendChild(tb);$("ptok").appendChild(q);
