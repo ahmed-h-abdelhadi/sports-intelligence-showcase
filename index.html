@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Court Insight — early-stage sports video portfolio</title>
+<meta name="description" content="Early-stage portfolio for tennis and padel match insight from ordinary recordings. No sports capability delivered yet.">
+<style>
+:root{--bg:#06122b;--bg2:#0b1d42;--ink:#eaf1ff;--mut:#9fb2d6;--lime:#c6f432;--line:#24407a;--warn:#ffd166}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 500px at 85% -10%,#173a7a55,transparent),var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Iowan Old Style","Palatino Linotype",serif}
+h1,h2,h3,nav,.k,.tag,button{font-family:"Avenir Next","Segoe UI",Helvetica,Arial,sans-serif}
+a{color:var(--lime)}a:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--lime);color:#000;padding:8px;z-index:9}
+header.top{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:center;padding:14px 5vw;position:sticky;top:0;background:#06122bee;border-bottom:1px solid var(--line);z-index:5}
+.logo{font:800 18px "Avenir Next","Segoe UI",Arial,sans-serif;letter-spacing:.04em}.logo b{color:var(--lime)}
+nav{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px}nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--lime)}
+section{padding:56px 5vw;max-width:1180px;margin:auto}
+h1{font-size:clamp(2.3rem,6vw,4.4rem);line-height:1.02;margin:.2em 0;letter-spacing:-.03em}
+h1 em{color:var(--lime);font-style:normal}
+h2{font-size:clamp(1.6rem,3vw,2.3rem);margin:0 0 .3em;letter-spacing:-.02em}
+h2:before{content:"";display:inline-block;width:.6em;height:.6em;background:var(--lime);border-radius:50%;margin-right:.4em;box-shadow:0 0 18px var(--lime)}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding-top:48px}
+.lede{color:var(--mut);font-size:1.15rem;max-width:34em}
+.pill{display:inline-block;border:1px solid var(--warn);color:var(--warn);padding:4px 12px;border-radius:99px;font:600 13px "Segoe UI",Arial,sans-serif}
+.court{aspect-ratio:3/4;max-width:340px;margin-left:auto;transform:rotate(4deg);background:linear-gradient(160deg,#143a86,#0a2354);border:3px solid var(--lime);border-radius:10px;position:relative;box-shadow:0 0 60px #c6f43233}
+.court i{position:absolute;display:block;border:2px solid #c6f432aa}
+.c1{inset:8% 10%}.c2{left:20%;right:20%;top:27%;bottom:27%}.c3{left:50%;top:27%;bottom:27%;border-width:0 0 0 2px!important}
+.c4{left:6%;right:6%;top:50%;border-width:3px 0 0!important;border-style:dashed!important}
+.ball{position:absolute;width:18px;height:18px;border-radius:50%;background:var(--lime);left:62%;top:34%;box-shadow:0 0 22px var(--lime)}
+.cap{font:12px "Segoe UI",Arial,sans-serif;color:var(--mut);text-align:right;margin-top:10px;max-width:340px;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:linear-gradient(180deg,var(--bg2),#081733);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{margin:.2em 0;font-size:1.05rem}.card p{margin:.3em 0;color:var(--mut);font-size:.95rem}
+.tag{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;border:1px solid var(--line);display:inline-block}
+.s-Envisioned{color:#9ec5ff}.s-Planned{color:var(--lime)}.s-Under{color:var(--warn)}
+.k{font-size:1.5rem;font-weight:800;color:var(--lime);overflow-wrap:anywhere}.kl{font:13px "Segoe UI",Arial,sans-serif;color:var(--mut)}
+.note{border-left:4px solid var(--warn);padding:8px 14px;background:#ffd16614;color:var(--ink);margin:14px 0;font-size:.95rem}
+.bar{height:14px;background:#0a1c42;border-radius:7px;overflow:hidden;display:flex;margin:6px 0}
+.bar span{display:block;height:100%}.b0{background:var(--lime)}.b1{background:#5aa0ff}.b2{background:#b48cff}.b3{background:#ff8fa3}
+.legend{font:12px "Segoe UI",Arial,sans-serif;color:var(--mut);display:flex;gap:14px;flex-wrap:wrap}
+.legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+.tl{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}.tl li{padding:0 0 18px 20px;position:relative}
+.tl li:before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--mut)}
+.tl li.now:before{background:var(--lime);border-color:var(--lime)}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;padding:0;list-style:none}
+.steps li{counter-increment:s;background:var(--bg2);border:1px dashed var(--line);border-radius:12px;padding:14px}
+.steps li:before{content:counter(s);color:var(--lime);font:800 22px sans-serif;display:block}
+.demo{border:2px dashed var(--line);border-radius:16px;padding:26px;text-align:center;color:var(--mut)}
+footer{padding:30px 5vw;color:var(--mut);font-size:14px;border-top:1px solid var(--line);text-align:center}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.court{margin:10px auto;transform:none;max-width:260px}.cap{text-align:center;margin:10px auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<a class="skip" href="#overview">Skip to content</a>
+<header class="top"><div class="logo">COURT<b>●</b>INSIGHT</div>
+<nav aria-label="Sections"><a href="#overview">Overview</a><a href="#capabilities">Capabilities</a><a href="#demonstrations">Demonstrations</a><a href="#economics">Economics</a><a href="#releases">Releases</a><a href="#methodology">Methodology</a><a href="#technology">Technology</a><a href="#improvement">Improvement</a></nav></header>
+<main>
+<section id="overview" class="hero"><div>
+<span class="pill">Early stage · no sports analysis delivered yet</span>
+<h1>Get more from <em>every match</em> you record.</h1>
+<p class="lede">Turn ordinary match video into a clear account of what happened: rallies, points and score, without hours of rewatching. Over time, turn what the footage shows into focused practice ideas and track progress.</p>
+<p class="lede">Pilot sports: tennis and padel. We promise only what observable camera evidence supports.</p></div>
+<div><div class="court" role="img" aria-label="Geometric concept illustration of a tennis court, not real footage"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><span class="ball"></span></div>
+<div class="cap">Concept illustration only. Not a product screenshot or real footage.</div></div></section>
+
+<section id="capabilities"><h2>Capabilities</h2>
+<p class="lede">Status shows maturity of intent. None of these is delivered; development foundations are separate from sports capability.</p>
+<div class="grid" id="caps"></div>
+<h3>Roadmap</h3><ol class="steps" id="road"></ol></section>
+
+<section id="demonstrations"><h2>Demonstrations</h2>
+<div class="demo"><p><strong>Evidence will appear here.</strong></p><p>Once real, consented and verified results exist, they will be shown with their limits. Until then there are no simulated analytics, sample recordings or mock dashboards.</p></div></section>
+
+<section id="economics"><h2>Economics</h2>
+<p class="note">Figures are known estimates with missing coverage. Measurements are kept distinct from invoices, human time and subscription cost. Missing actual cost, allocations, duration and human time are shown as not recorded, never as zero.</p>
+<div class="grid" id="kpis"></div>
+<h3>Phase known cost</h3><div id="pcost"></div>
+<h3>Phase tokens</h3>
+<div class="legend"><span><b class="b0"></b>Input</span><span><b class="b1"></b>Output</span><span><b class="b2"></b>Cache read</span><span><b class="b3"></b>Cache write</span></div>
+<div id="ptok"></div>
+<h3>Duration and human availability</h3><div class="grid" id="pdur"></div>
+<h3>Public data freshness</h3><div class="card" id="fresh">Loading showcase.json…</div></section>
+
+<section id="releases"><h2>Releases</h2>
+<ul class="tl"><li class="now"><span class="tag">Development release</span><h3>MVDO-01</h3><p id="rel">Foundation release for the development process. Details load from showcase data.</p></li>
+<li><span class="tag">Product release</span><h3>None yet</h3><p>No product release or sports capability has shipped.</p></li></ul></section>
+
+<section id="methodology"><h2>Methodology</h2>
+<p>Humans set direction and approve gates; specialised AI agents plan, build and verify; deterministic tools check and account for the work.</p>
+<ol class="steps"><li><b>Direct</b><br>Human sets goals and limits.</li><li><b>Build</b><br>AI works on scoped tasks.</li><li><b>Verify</b><br>Reproducible checks run.</li><li><b>Approve</b><br>Human decides before anything is public.</li></ol>
+<p class="note">Context measurement: one serialized context comparison measured 32,046 vs 8,980 bytes. This is a single observation; no token or cost savings are established.</p></section>
+
+<section id="technology"><h2>Technology</h2><div class="grid" id="tech"></div></section>
+
+<section id="improvement"><h2>Improvement</h2>
+<p>Next: record cost and human time with full coverage, separate invoices from estimates, then test what ordinary footage can reliably show. Capabilities move forward only when evidence supports it.</p></section>
+</main>
+<footer>Local static candidate. Not published. No analytics, no external requests.</footer>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+var NR="Not recorded";
+function has(v){return v!==null&&v!==undefined&&v!==""}
+function usd(m){return has(m)&&isFinite(m)?"$"+(m/1e6).toFixed(4):NR}
+function num(n){return has(n)&&isFinite(n)?Number(n).toLocaleString("en-US"):NR}
+function card(t,s,p,cls){var c=el("div","card");c.appendChild(el("span","tag "+(cls||""),s));c.appendChild(el("h3",null,t));c.appendChild(el("p",null,p));return c}
+[["Match understanding","Envisioned","Reconstruct rallies, points and score from ordinary match recordings."],["Ball and player tracking","Under investigation","Follow play over time and flag what the camera cannot see."],["Technique analysis","Envisioned","Review movement, positioning and stroke patterns from repeatable recordings."],["Tactical insights","Envisioned","Understand shot choices, court coverage and recurring patterns."],["3D and movement analysis","Envisioned","Explore spatial and biomechanical measurements where the footage supports them."],["Personalized coaching","Envisioned","Turn verified observations into focused practice and track progress over time."]].forEach(function(c){$("caps").appendChild(card(c[0],c[1],c[2],"s-"+c[1].split(" ")[0]))});
+["Establish representative recording and evaluation baselines","Validate what can be measured reliably from ordinary footage","Prototype the highest-value recording-to-insight workflow"].forEach(function(t){$("road").appendChild(el("li",null,t))});
+[["Claude Code","Used","Specialized AI development work"],["n8n","Used","Coordinates scoped development tasks"],["GitHub","Used","Versions artifacts and runs verification"],["Deterministic tools","Used","Reproducible checks and accounting"],["A11 Actions and Flows","Evaluated","Explored for reusable execution"],["Sports computer vision","Planned","Evaluate tracking and reconstruction feasibility"]].forEach(function(c){$("tech").appendChild(card(c[0],c[1],c[2],c[1]=="Planned"?"s-Planned":""))});
+function kpi(l,v){var c=el("div","card");c.appendChild(el("div","k",v));c.appendChild(el("div","kl",l));$("kpis").appendChild(c)}
+function render(env){
+var d=env.data||{};
+kpi("Known estimated cost (partial coverage)",usd(d.known_estimated_micro_usd));
+kpi("Actual billed",usd(d.actual_billed_micro_usd));
+kpi("Additional paid purchases",usd(d.additional_paid_purchases_micro_usd));
+kpi("Subscription allocation",usd(d.subscription_allocation_micro_usd));
+kpi("Infrastructure",usd(d.infrastructure_micro_usd));
+kpi("Dataset",usd(d.dataset_micro_usd));
+kpi("Elapsed project days",num(d.elapsed_project_days));
+kpi("Human minutes",has(d.human_minutes)?num(d.human_minutes):NR);
+var ph=Array.isArray(d.phases)?d.phases:[];
+var mx=Math.max.apply(null,ph.map(function(p){return p.estimated_micro_usd||0}).concat([1]));
+var tm=Math.max.apply(null,ph.map(function(p){var t=p.tokens||{};return(t.input_tokens||0)+(t.output_tokens||0)+(t.cache_read_tokens||0)+(t.cache_write_tokens||0)}).concat([1]));
+if(!ph.length){$("pcost").appendChild(el("p",null,"No phase data available."))}
+ph.forEach(function(p){
+var r=el("div");r.appendChild(el("div","kl",(p.label||"Phase")+" — "+usd(p.estimated_micro_usd)+" ("+num(p.measured_estimates)+" measured estimates, "+num(p.observations)+" observations)"));
+var b=el("div","bar");b.setAttribute("role","img");b.setAttribute("aria-label",(p.label||"Phase")+" known cost "+usd(p.estimated_micro_usd));
+var s=el("span","b0");s.style.width=Math.max(1,(p.estimated_micro_usd||0)/mx*100)+"%";b.appendChild(s);r.appendChild(b);$("pcost").appendChild(r);
+var t=p.tokens||{},cv=p.token_coverage||{};var q=el("div");
+var ks=["input_tokens","output_tokens","cache_read_tokens","cache_write_tokens"];
+q.appendChild(el("div","kl",(p.label||"Phase")+" — "+ks.map(function(k){return k.replace("_tokens","").replace("_"," ")+" "+num(t[k])+(cv[k]?" ("+cv[k][0]+"/"+cv[k][1]+" covered)":"")}).join(", ")));
+var tb=el("div","bar");tb.setAttribute("role","img");tb.setAttribute("aria-label",(p.label||"Phase")+" token mix");
+ks.forEach(function(k,i){var x=el("span","b"+i);x.style.width=((t[k]||0)/tm*100)+"%";tb.appendChild(x)});
+q.appendChild(tb);$("ptok").appendChild(q);
+var c=el("div","card");c.appendChild(el("h3",null,p.label||"Phase"));
+c.appendChild(el("p",null,"Recorded execution: "+(has(p.recorded_execution_seconds)?num(p.recorded_execution_seconds)+" s":NR)));
+c.appendChild(el("p",null,"Human availability: "+(has(p.human_minutes)?num(p.human_minutes)+" min":NR)));
+$("pdur").appendChild(c)});
+var f=$("fresh");f.textContent="";
+var age=env.synced_at?Math.floor((Date.now()-Date.parse(env.synced_at))/864e5):NaN;
+f.appendChild(el("p",null,"Synced at: "+(env.synced_at||NR)+(isFinite(age)&&age>=0?" ("+age+" days ago)":"")));
+f.appendChild(el("p",null,"Synchronization status: "+(env.synchronization_status||NR)));
+f.appendChild(el("p",null,"Content SHA-256: "+(env.content_sha256||NR)));
+f.appendChild(el("p",null,"Schema: "+(d.schema_version||NR)+" · Product status: "+(d.product_status||NR)+" · Delivered product capabilities: "+num(d.delivered_product_capabilities)));
+$("rel").textContent="Development release "+(d.latest_development_release||"MVDO-01")+", dated "+(d.release_date||NR)+". Verified development releases: "+num(d.verified_development_releases)+". Verified full requirements: "+num(d.verified_full_requirements)+". Baseline features verified: "+num(d.verified_baseline_feature_count)+"."}
+fetch("./showcase.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(render).catch(function(){
+$("fresh").textContent="Public data unavailable here (opening from file:// can block loading). Values are not shown rather than guessed.";
+$("kpis").appendChild(el("p",null,"Economic data unavailable: "+NR+"."))});
+})();
+</script></body></html>

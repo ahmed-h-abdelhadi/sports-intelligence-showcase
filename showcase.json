@@ -1,0 +1,220 @@
+{
+  "content_sha256": "b4d7e916dabc820d6fabe70784a6ff563551ba5ecaa82b788e5b3b8b897adfb7",
+  "data": {
+    "actual_billed_micro_usd": null,
+    "additional_paid_purchases_micro_usd": 0,
+    "baseline_estimated_micro_usd_at_acceptance": 728082,
+    "capabilities": [
+      [
+        "Match understanding",
+        "Envisioned",
+        "Reconstruct rallies, points and score from ordinary match recordings."
+      ],
+      [
+        "Ball and player tracking",
+        "Under investigation",
+        "Follow play over time and flag what the camera cannot see."
+      ],
+      [
+        "Technique analysis",
+        "Envisioned",
+        "Review movement, positioning and stroke patterns from repeatable recordings."
+      ],
+      [
+        "Tactical insights",
+        "Envisioned",
+        "Understand shot choices, court coverage and recurring patterns."
+      ],
+      [
+        "3D and movement analysis",
+        "Envisioned",
+        "Explore spatial and biomechanical measurements where the footage supports them."
+      ],
+      [
+        "Personalized coaching",
+        "Envisioned",
+        "Turn verified observations into focused practice and track progress over time."
+      ]
+    ],
+    "dataset_micro_usd": null,
+    "delivered_product_capabilities": 0,
+    "elapsed_project_days": null,
+    "human_minutes": null,
+    "infrastructure_micro_usd": null,
+    "known_estimated_micro_usd": 1243711,
+    "latest_development_release": "MVDO-01",
+    "latest_product_release": null,
+    "phases": [
+      {
+        "estimated_micro_usd": 112627,
+        "label": "Development foundations",
+        "measured_estimates": 8,
+        "observations": 14,
+        "recorded_execution_seconds": 296.203,
+        "token_coverage": {
+          "cache_read_tokens": [
+            8,
+            16
+          ],
+          "cache_write_tokens": [
+            8,
+            16
+          ],
+          "input_tokens": [
+            8,
+            16
+          ],
+          "output_tokens": [
+            8,
+            16
+          ]
+        },
+        "tokens": {
+          "cache_read_tokens": 0,
+          "cache_write_tokens": 41802,
+          "input_tokens": 10,
+          "output_tokens": 5153
+        }
+      },
+      {
+        "estimated_micro_usd": 236541,
+        "label": "Reliability and accounting",
+        "measured_estimates": 7,
+        "observations": 7,
+        "recorded_execution_seconds": 112.11,
+        "token_coverage": {
+          "cache_read_tokens": [
+            5,
+            7
+          ],
+          "cache_write_tokens": [
+            5,
+            7
+          ],
+          "input_tokens": [
+            5,
+            7
+          ],
+          "output_tokens": [
+            5,
+            7
+          ]
+        },
+        "tokens": {
+          "cache_read_tokens": 9543,
+          "cache_write_tokens": 15189,
+          "input_tokens": 12,
+          "output_tokens": 7316
+        }
+      },
+      {
+        "estimated_micro_usd": 728082,
+        "label": "Verified development cycle",
+        "measured_estimates": 14,
+        "observations": 15,
+        "recorded_execution_seconds": 495.954,
+        "token_coverage": {
+          "cache_read_tokens": [
+            14,
+            15
+          ],
+          "cache_write_tokens": [
+            14,
+            15
+          ],
+          "input_tokens": [
+            14,
+            15
+          ],
+          "output_tokens": [
+            14,
+            15
+          ]
+        },
+        "tokens": {
+          "cache_read_tokens": 24756,
+          "cache_write_tokens": 72161,
+          "input_tokens": 68,
+          "output_tokens": 44088
+        }
+      },
+      {
+        "estimated_micro_usd": 166461,
+        "label": "Showcase development",
+        "measured_estimates": 5,
+        "observations": 5,
+        "recorded_execution_seconds": 97.828,
+        "token_coverage": {
+          "cache_read_tokens": [
+            5,
+            5
+          ],
+          "cache_write_tokens": [
+            5,
+            5
+          ],
+          "input_tokens": [
+            5,
+            5
+          ],
+          "output_tokens": [
+            5,
+            5
+          ]
+        },
+        "tokens": {
+          "cache_read_tokens": 1739,
+          "cache_write_tokens": 15757,
+          "input_tokens": 22,
+          "output_tokens": 14699
+        }
+      }
+    ],
+    "product_status": "Pre-implementation",
+    "release_date": "2026-12-10",
+    "roadmap": [
+      "Establish representative recording and evaluation baselines",
+      "Validate what can be measured reliably from ordinary footage",
+      "Prototype the highest-value recording-to-insight workflow"
+    ],
+    "schema_version": 1,
+    "subscription_allocation_micro_usd": null,
+    "technologies": [
+      [
+        "Claude Code",
+        "Used",
+        "Specialized AI development work"
+      ],
+      [
+        "n8n",
+        "Used",
+        "Coordinates scoped development tasks"
+      ],
+      [
+        "GitHub",
+        "Used",
+        "Versions artifacts and runs verification"
+      ],
+      [
+        "Deterministic tools",
+        "Used",
+        "Reproducible checks and accounting"
+      ],
+      [
+        "A11 Actions and Flows",
+        "Evaluated",
+        "Explored for reusable execution"
+      ],
+      [
+        "Sports computer vision",
+        "Planned",
+        "Evaluate tracking and reconstruction feasibility"
+      ]
+    ],
+    "verified_baseline_feature_count": 1,
+    "verified_development_releases": 1,
+    "verified_full_requirements": null
+  },
+  "synced_at": "2026-12-10T12:40:05+00:00",
+  "synchronization_status": "local_preview"
+}
