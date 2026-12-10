@@ -1,5 +1,5 @@
 {
-  "content_sha256": "7097c4c6402f82c745e2b69412e91a916ca33600e551db08e47bfee611240e2e",
+  "content_sha256": "283488e83bb0b4b2cec1cf98d8b4e4d0b8a9369da840fb417bddc590684e4e11",
   "data": {
     "actual_billed_micro_usd": null,
     "additional_paid_purchases_micro_usd": 0,
@@ -41,9 +41,9 @@
     "elapsed_project_days": null,
     "human_minutes": null,
     "infrastructure_micro_usd": null,
-    "known_estimated_micro_usd": 1499274,
+    "known_estimated_micro_usd": 12984536,
     "latest_development_release": "MVDO-01",
-    "latest_product_release": null,
+    "latest_product_release": "v0.1.0 · Local Video Intake",
     "phases": [
       {
         "estimated_micro_usd": 112627,
@@ -139,38 +139,131 @@
         }
       },
       {
-        "estimated_micro_usd": 422024,
+        "estimated_micro_usd": 453043,
         "label": "Showcase development",
-        "measured_estimates": 11,
-        "observations": 11,
-        "recorded_execution_seconds": 205.047,
+        "measured_estimates": 12,
+        "observations": 12,
+        "recorded_execution_seconds": 223.031,
         "token_coverage": {
           "cache_read_tokens": [
-            11,
-            11
+            12,
+            12
           ],
           "cache_write_tokens": [
-            11,
-            11
+            12,
+            12
           ],
           "input_tokens": [
-            11,
-            11
+            12,
+            12
           ],
           "output_tokens": [
-            11,
-            11
+            12,
+            12
           ]
         },
         "tokens": {
           "cache_read_tokens": 21493,
-          "cache_write_tokens": 65043,
-          "input_tokens": 52,
-          "output_tokens": 27730
+          "cache_write_tokens": 69091,
+          "input_tokens": 56,
+          "output_tokens": 29819
+        }
+      },
+      {
+        "estimated_micro_usd": 1436079,
+        "label": "Development organization",
+        "measured_estimates": 31,
+        "observations": 31,
+        "recorded_execution_seconds": 671.093,
+        "token_coverage": {
+          "cache_read_tokens": [
+            30,
+            31
+          ],
+          "cache_write_tokens": [
+            30,
+            31
+          ],
+          "input_tokens": [
+            30,
+            31
+          ],
+          "output_tokens": [
+            30,
+            31
+          ]
+        },
+        "tokens": {
+          "cache_read_tokens": 1187651,
+          "cache_write_tokens": 690303,
+          "input_tokens": 168,
+          "output_tokens": 50581
+        }
+      },
+      {
+        "estimated_micro_usd": 361150,
+        "label": "Specialist consultation",
+        "measured_estimates": 30,
+        "observations": 30,
+        "recorded_execution_seconds": 209.576,
+        "token_coverage": {
+          "cache_read_tokens": [
+            30,
+            30
+          ],
+          "cache_write_tokens": [
+            30,
+            30
+          ],
+          "input_tokens": [
+            30,
+            30
+          ],
+          "output_tokens": [
+            30,
+            30
+          ]
+        },
+        "tokens": {
+          "cache_read_tokens": 0,
+          "cache_write_tokens": 139686,
+          "input_tokens": 120,
+          "output_tokens": 27322
+        }
+      },
+      {
+        "estimated_micro_usd": 9657014,
+        "label": "Local Video Intake development",
+        "measured_estimates": 54,
+        "observations": 56,
+        "recorded_execution_seconds": 3751.375,
+        "token_coverage": {
+          "cache_read_tokens": [
+            54,
+            56
+          ],
+          "cache_write_tokens": [
+            54,
+            56
+          ],
+          "input_tokens": [
+            54,
+            56
+          ],
+          "output_tokens": [
+            54,
+            56
+          ]
+        },
+        "tokens": {
+          "cache_read_tokens": 478930,
+          "cache_write_tokens": 1056964,
+          "input_tokens": 260,
+          "output_tokens": 512612
         }
       }
     ],
-    "product_status": "Pre-implementation",
+    "product_status": "Engineering foundation: graphical intake and management of short synthetic fixtures. Real recordings and sports analytics are planned.",
     "release_date": "2026-12-10",
     "roadmap": [
       "Establish representative recording and evaluation baselines",
@@ -209,12 +302,22 @@
         "Sports computer vision",
         "Planned",
         "Evaluate tracking and reconstruction feasibility"
+      ],
+      [
+        "Python and Tkinter",
+        "Used",
+        "Local graphical recording intake and session management."
+      ],
+      [
+        "Browser playback and safe media decoding",
+        "Planned",
+        "Real Recording Readiness technology evaluation."
       ]
     ],
     "verified_baseline_feature_count": 1,
     "verified_development_releases": 1,
     "verified_full_requirements": null
   },
-  "synced_at": "2026-12-10T13:01:28+00:00",
+  "synced_at": "2026-12-10T21:17:32+00:00",
   "synchronization_status": "public_snapshot"
 }

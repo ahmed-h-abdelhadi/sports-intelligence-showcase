@@ -1,0 +1,286 @@
+{
+  "economics": {
+    "actual_invoice_micro_usd": null,
+    "additional_paid_micro_usd": null,
+    "cutoff": "2026-12-10T21:17:32+00:00",
+    "note": "Project model estimates include the release estimate. Reservations are separate exposure. Invoice totals, subscription allocation, infrastructure, human effort and some model usage are unmeasured.",
+    "project_estimate_micro_usd": 12984536
+  },
+  "generated_at": "2026-12-10T21:17:32+00:00",
+  "latest_version": "0.1.0",
+  "maturity": [
+    {
+      "name": "Recording ingestion",
+      "note": "Local registered synthetic fixtures and application-managed sessions.",
+      "status": "Accepted product capability"
+    },
+    {
+      "name": "Recording quality assessment",
+      "note": "Technical fixture checks and actionable warnings. Brightness and blur remain experimental.",
+      "status": "Accepted product capability"
+    },
+    {
+      "name": "Court and camera intelligence",
+      "note": "Candidate work for future recording and perception releases.",
+      "status": "Research"
+    },
+    {
+      "name": "Player detection and tracking",
+      "note": "Requires evidence from representative recordings.",
+      "status": "Research"
+    },
+    {
+      "name": "Pose and biomechanics",
+      "note": "Measurement validity and recording limits are future gates.",
+      "status": "Not implemented"
+    },
+    {
+      "name": "Ball and racket intelligence",
+      "note": "Visibility and temporal continuity need validation.",
+      "status": "Research"
+    },
+    {
+      "name": "Three-dimensional reconstruction",
+      "note": "Monocular player and ball 3D remain mandatory MVP targets.",
+      "status": "Research"
+    },
+    {
+      "name": "Sport-specific events",
+      "note": "An approved future roadmap outcome.",
+      "status": "Not implemented"
+    },
+    {
+      "name": "Automatic scoring",
+      "note": "Complete scoring remains a mandatory MVP target.",
+      "status": "Research"
+    },
+    {
+      "name": "Performance analytics",
+      "note": "Technology and metrics require supporting evidence.",
+      "status": "Not implemented"
+    },
+    {
+      "name": "Player profiles",
+      "note": "Planned with privacy and data retention safeguards.",
+      "status": "Not implemented"
+    },
+    {
+      "name": "Personalized coaching",
+      "note": "Long-term goal grounded in independently verified insights.",
+      "status": "Not implemented"
+    },
+    {
+      "name": "Cloud processing and API",
+      "note": "Private asynchronous access is part of the future MVP.",
+      "status": "Not implemented"
+    }
+  ],
+  "releases": [
+    {
+      "changes": [
+        "Generate and ingest short synthetic fixtures for tennis and padel in a graphical window.",
+        "Watch, pause and restart the actual imported synthetic clip.",
+        "Inspect technical recording facts, verdicts and suggested fixes.",
+        "Reopen saved sessions after restart and delete selected managed recordings and derivatives."
+      ],
+      "conditions": "Local Windows graphical application. Only its registered, short generated fixtures are supported.",
+      "date": "2026-12-10",
+      "improvements": [
+        "Introduced candidate-bound product and repository test lanes during closure.",
+        "Planned a representative browser journey and unprompted usability checks for the next release.",
+        "Planned smaller persisted work packages and completeness checks before model dispatch. Their impact has yet to be measured."
+      ],
+      "lessons": [
+        "Product testing showed that technical playback and report assertions left usability gaps.",
+        "Early planning used 23 model invocations before implementation dispatch. The first preserved media slice arrived about 2 hours 27 minutes after the first task. That elapsed time includes interruptions. Two timeouts left unresolved exposure.",
+        "The graphical amendment exceeded its invocation forecast. Its reported estimate was within the forecast range.",
+        "Human and engineering intervention was required. This release does not establish an autonomy or efficiency trend."
+      ],
+      "limitations": [
+        "Synthetic footage uses abstract technical test patterns.",
+        "Session labels and reports are technical. Short clips limit meaningful playback interaction.",
+        "Brightness and blur findings are experimental and do not gate ingestion.",
+        "Actual smartphone recordings, sports perception and performance analytics are planned.",
+        "An approved screenshot or demo clip is not yet available."
+      ],
+      "metrics": {
+        "actual_invoice_micro_usd": null,
+        "blocked": 14,
+        "cache_read_tokens": 478930,
+        "cache_write_tokens": 1056964,
+        "cutoff": "2026-12-10T20:48:45.692346+00:00",
+        "estimated_micro_usd": 9657014,
+        "estimates_measured": 54,
+        "forecast": {
+          "actual_estimated_micro_usd": 2843006,
+          "actual_invocations": 13,
+          "estimated_high": 3500000,
+          "estimated_low": 1500000,
+          "invocations_high": 10,
+          "invocations_low": 7,
+          "label": "Graphical amendment"
+        },
+        "input_tokens": 260,
+        "invocations": 56,
+        "observations": 56,
+        "output_tokens": 512612,
+        "reserved_micro_usd": 4000000,
+        "stage_costs": [
+          {
+            "estimated_micro_usd": 2658618,
+            "invocations": 23,
+            "name": "Planning before implementation"
+          },
+          {
+            "estimated_micro_usd": 3714377,
+            "invocations": 17,
+            "name": "Backend implementation and verification"
+          },
+          {
+            "estimated_micro_usd": 2843006,
+            "invocations": 13,
+            "name": "Graphical amendment"
+          },
+          {
+            "estimated_micro_usd": 441013,
+            "invocations": 3,
+            "name": "Release reconciliation"
+          }
+        ],
+        "timeouts": 2,
+        "token_records": 54
+      },
+      "name": "Graphical Local Video Intake",
+      "next": "Real Recording Readiness: authorized smartphone footage, a browser-first workflow and readable recording guidance.",
+      "objective": "Prove the local recording lifecycle before bringing real sports recordings into Court Insight.",
+      "verification": [
+        "The reconciled release passed 33 isolated product tests, native Windows verification and both exact-version private CI lanes.",
+        "Independent review passed. The Product Owner exercised tennis and padel intake and formally accepted the release."
+      ],
+      "version": "0.1.0"
+    }
+  ],
+  "roadmap": [
+    {
+      "capabilities": [
+        "Generate and ingest actual approved synthetic fixtures",
+        "Play, pause and restart the exact ingested asset",
+        "Inspect technical feedback and manage saved sessions"
+      ],
+      "feasibility": "Released for local synthetic fixtures.",
+      "name": "Graphical Local Video Intake",
+      "outcome": "Generate, watch, inspect, reopen and delete actual synthetic clips in a graphical window.",
+      "status": "Accepted",
+      "version": "0.1"
+    },
+    {
+      "capabilities": [
+        "Ingest and play approved MP4 profiles and any additional documented common smartphone formats selected from representative evidence",
+        "Report measured resolution, decoded orientation, actual presentation timing, frame rate, duration, lighting and motion blur assessment with limits",
+        "Show available, limited, experimental and unsupported status with reasons and guidance"
+      ],
+      "feasibility": "Requires the preceding validated product and research evidence.",
+      "name": "Real Recording Readiness",
+      "outcome": "Users can open their own authorized video, watch it and understand recording constraints before committing to analysis.",
+      "status": "Planned",
+      "version": "0.2"
+    },
+    {
+      "capabilities": [
+        "Detect court landmarks and boundaries, estimate camera/court transform and map positions to court coordinates",
+        "Detect and track players for tennis singles and padel doubles",
+        "Synchronize overlays and top-down view, label unreliable or unavailable intervals"
+      ],
+      "feasibility": "Requires the preceding validated product and research evidence.",
+      "name": "Court and Player Perception",
+      "outcome": "Users can follow players against a stable court overlay and inspect a synchronized top-down map.",
+      "status": "Research-dependent",
+      "version": "0.3"
+    },
+    {
+      "capabilities": [
+        "Assign a visible track to a profile once and represent anonymous opponents and temporary teams",
+        "Reversibly correct assignments and suppress uncertain persistent attribution",
+        "Show physical trajectories, distance, speed, coverage, heatmaps and validated padel team spacing where geometry supports them"
+      ],
+      "feasibility": "Requires the preceding validated product and research evidence.",
+      "name": "Player Movement and Pose Intelligence",
+      "outcome": "Users can find their movement paths, coverage, supported metrics and visual body landmarks in both recording profiles.",
+      "status": "Research-dependent",
+      "version": "0.4"
+    },
+    {
+      "capabilities": [
+        "Deliver conditional 2D ball tracking and evidence-linked bounce/contact candidates",
+        "Expose the visibility limits of racket observations",
+        "Run independently reproducible player pose and ball 3D research under representative capture conditions and present results with uncertainty"
+      ],
+      "feasibility": "Requires the preceding validated product and research evidence.",
+      "name": "Ball, Racket and Initial 3D Intelligence",
+      "outcome": "Users follow real ball trajectories, seek to likely bounces/contacts, and inspect measured limits of a bounded 3D prototype.",
+      "status": "Research-dependent",
+      "version": "0.5"
+    },
+    {
+      "capabilities": [
+        "Represent court/environment, camera geometry, entity IDs, time and coordinate frames, and validated player positions/pose and supported ball tracks",
+        "Store positions, velocities, orientations, interactions, units, source/version and uncertainty where observable",
+        "Quantitatively validate player and ball 3D against independent references"
+      ],
+      "feasibility": "Requires the preceding validated product and research evidence.",
+      "name": "Unified 3D Physical World Model",
+      "outcome": "Users explore a time-aligned 3D reconstruction and know what is observed, reconstructed, inferred, predicted, uncertain or unavailable.",
+      "status": "Research-dependent",
+      "version": "0.6"
+    },
+    {
+      "capabilities": [
+        "Recognize match/training and active/inactive intervals, including supported phase and break types",
+        "Find rallies, serves, contacts, bounces and supported shot labels in tennis and padel, including padel wall interactions",
+        "Find structured/unstructured, no-ball, coach-fed and individual/multiplayer drill intervals and repetitions under approved evidence conditions"
+      ],
+      "feasibility": "Requires the preceding validated product and research evidence.",
+      "name": "Sport-Specific Event and Training Intelligence",
+      "outcome": "Users jump to rallies, serves, shots, padel wall interactions or drill repetitions and inspect why a classification was made.",
+      "status": "Research-dependent",
+      "version": "0.7"
+    },
+    {
+      "capabilities": [
+        "Automatically identify point boundaries, outcomes and serving order and reconstruct point/game/set/tie-break state for supported profiles",
+        "Distinguish unknown outcomes, score hypotheses and illegal transitions",
+        "Validate against complete independent matches separately for each sport/profile"
+      ],
+      "feasibility": "Requires the preceding validated product and research evidence.",
+      "name": "Automatic Scoring and Match Reconstruction",
+      "outcome": "Users inspect automatically reconstructed score, point history and game/set progression, and jump to the video evidence for each call.",
+      "status": "Research-dependent",
+      "version": "0.8"
+    },
+    {
+      "capabilities": [
+        "Expose validated movement, positioning/tactical, shot placement, rally/match and biomechanical/technique metrics as evidence permits, with prerequisites, units, denominator and uncertainty",
+        "Persist sport-specific player history, distinguish training/match context and support selective recomputation",
+        "Explain evidence-backed recurring patterns and abstain on inadequate evidence"
+      ],
+      "feasibility": "Requires the preceding validated product and research evidence.",
+      "name": "Integrated Performance Analytics and Player Intelligence",
+      "outcome": "Users open analysis tied to original evidence, compare comparable sessions and find supported areas for improvement.",
+      "status": "Research-dependent",
+      "version": "0.9"
+    },
+    {
+      "capabilities": [
+        "Operate the single fixed smartphone upload-to-results journey for both sports and both profiles after one initial annotation",
+        "Deliver validated 3D player and 3D ball reconstruction where applicable, and independently validated complete automatic scoring for both sports' supported full-court match profiles",
+        "Deliver adaptive capabilities, sport events, validated analytics, persistent profiles and historical comparisons with transparent provenance and limitations"
+      ],
+      "feasibility": "Requires the preceding validated product and research evidence.",
+      "name": "Court Insight MVP",
+      "outcome": "Record, upload, identify players once, then inspect asynchronous post-session results, trustworthy physical and sporting evidence and useful player comparisons in one product.",
+      "status": "Research-dependent",
+      "version": "1.0"
+    }
+  ],
+  "schema_version": 1
+}

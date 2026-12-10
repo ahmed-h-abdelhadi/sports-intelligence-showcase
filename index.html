@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Court Insight — early-stage sports video portfolio</title>
-<meta name="description" content="Early-stage portfolio for tennis and padel match insight from ordinary recordings. No sports capability delivered yet.">
+<meta name="description" content="Early-stage portfolio for tennis and padel match insight from ordinary recordings. Local synthetic intake accepted. Sports analytics are planned.">
 <style>
 :root{--bg:#06122b;--bg2:#0b1d42;--ink:#eaf1ff;--mut:#9fb2d6;--lime:#c6f432;--line:#24407a;--warn:#ffd166}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -47,27 +47,299 @@ h2:before{content:"";display:inline-block;width:.6em;height:.6em;background:var(
 footer{padding:30px 5vw;color:var(--mut);font-size:14px;border-top:1px solid var(--line);text-align:center}
 @media(max-width:800px){.hero{grid-template-columns:1fr}.court{margin:10px auto;transform:none;max-width:260px}.cap{text-align:center;margin:10px auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#fresh{overflow-wrap:anywhere}
 </style></head><body>
 <a class="skip" href="#overview">Skip to content</a>
 <header class="top"><div class="logo">COURT<b>●</b>INSIGHT</div>
 <nav aria-label="Sections"><a href="#overview">Overview</a><a href="#capabilities">Capabilities</a><a href="#demonstrations">Demonstrations</a><a href="#economics">Economics</a><a href="#releases">Releases</a><a href="#methodology">Methodology</a><a href="#technology">Technology</a><a href="#improvement">Improvement</a></nav></header>
 <main>
 <section id="overview" class="hero"><div>
-<span class="pill">Early stage · no sports analysis delivered yet</span>
+<span class="pill">First product release accepted · local synthetic recordings</span>
 <h1>Get more from <em>every match</em> you record.</h1>
-<p class="lede">Turn ordinary match video into a clear account of what happened: rallies, points and score, without hours of rewatching. Over time, turn what the footage shows into focused practice ideas and track progress.</p>
-<p class="lede">Pilot sports: tennis and padel. We promise only what observable camera evidence supports.</p></div>
+<p class="lede">Court Insight helps players and coaches learn from a single smartphone recording. The long-term goal is to reconstruct play, explain performance and guide better practice.</p>
+<p class="lede">The first accepted release proves local intake and playback with synthetic fixtures. Real recordings are next, with tennis singles and padel doubles as the initial targets.</p></div>
 <div><div class="court" role="img" aria-label="Geometric concept illustration of a tennis court, not real footage"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><span class="ball"></span></div>
 <div class="cap">Concept illustration only. Not a product screenshot or real footage.</div></div></section>
 
+<!-- Begin governed product projection -->
+<style>
+.ci-release-lede{max-width:62ch;color:var(--mut)}
+.ci-release-panel{padding:clamp(20px,4vw,36px);border:1px solid var(--line);border-radius:18px;background:linear-gradient(130deg,var(--bg2),var(--bg));margin-top:20px}
+.ci-release-panel h3{margin:.4em 0;line-height:1.2;font-size:clamp(1.35rem,3vw,2rem)}
+.ci-release-meta{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-bottom:12px}
+.ci-release-meta .tag[data-state="Accepted"]{color:var(--lime);border-color:var(--lime)}
+.ci-release-meta time,.ci-release-caption{font:14px/1.5 "Segoe UI",sans-serif;color:var(--mut)}
+.ci-release-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px}
+.ci-release-grid h4{margin:12px 0 0;font:700 15px/1.5 "Segoe UI",sans-serif;color:var(--ink)}
+.ci-release-panel p,.ci-release-panel ul{margin:.5em 0}
+.ci-release-panel ul,.ci-release-detail ul{padding-left:1.3em}
+.ci-release-detail{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+.ci-release-detail summary{cursor:pointer;font:650 16px/1.5 "Segoe UI",sans-serif;color:var(--ink)}
+.ci-release-detail summary .tag{margin-left:8px}
+.ci-release-detail p{margin:10px 0;color:var(--mut)}
+.ci-release-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;align-items:start}
+.ci-release-table{width:100%;border-collapse:collapse;font:14px/1.45 "Segoe UI",sans-serif;margin:.8rem 0 1.25rem}
+.ci-release-table caption{text-align:left;color:var(--mut);margin-bottom:8px}
+.ci-release-table th,.ci-release-table td{text-align:left;padding:.6em;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+.ci-release-table th[scope="row"]{width:45%;font-weight:600}
+.ci-release-table tr:last-child>*{border-bottom:0}
+.ci-release-stages{font:14px/1.5 "Segoe UI",sans-serif}
+.ci-release-stages meter{width:100%;display:block;accent-color:var(--lime);height:12px}
+.ci-release-stages p{margin:10px 0}
+.ci-release-economics .grid{margin:16px 0}
+@media(max-width:720px){.ci-release-grid,.ci-release-list{grid-template-columns:1fr}}
+</style>
+
+<section id="product-release" aria-labelledby="product-release-title">
+  <h2 id="product-release-title">Latest accepted release</h2>
+  <div class="ci-release-lede" id="ci-release-status" role="status">Loading the release record…</div>
+  <div id="ci-latest-release"></div>
+  <div id="ci-release-history"></div>
+  <noscript><p>Enable JavaScript or open the <a href="./release-snapshot.json">release record</a>.</p></noscript>
+</section>
+
+<section id="product-roadmap" aria-labelledby="product-roadmap-title">
+  <h2 id="product-roadmap-title">Product roadmap</h2>
+  <p class="ci-release-lede">Explore each milestone from recording intake to the first sports intelligence MVP. Expand a release to see what it aims to deliver and what it depends on.</p>
+  <div class="ci-release-list" id="ci-roadmap"></div>
+</section>
+
+<section id="capability-maturity" aria-labelledby="capability-maturity-title">
+  <h2 id="capability-maturity-title">Capability maturity</h2>
+  <p class="ci-release-lede">Each status describes the evidence available for that capability. An accepted intake workflow can still have a narrow operating envelope.</p>
+  <div class="grid" id="ci-maturity"></div>
+</section>
+
+<section id="release-economics" class="ci-release-economics" aria-labelledby="release-economics-title">
+  <h2 id="release-economics-title">Release economics</h2>
+  <p class="ci-release-lede">Known API-equivalent estimates, unresolved reservations and actual invoices are shown separately. The cumulative project estimate already includes the release totals below.</p>
+  <div class="grid" id="ci-economics-summary"></div>
+  <p class="ci-release-caption" id="ci-economics-cutoff"></p>
+  <p class="note" id="ci-economics-note" hidden></p>
+  <div id="ci-economics-history"></div>
+</section>
+
+<script>
+(() => {
+  const byId = (id) => document.getElementById(id);
+  const notRecorded = "Not recorded";
+  const formatCount = new Intl.NumberFormat("en-US");
+  const formatPrice = new Intl.NumberFormat("en-US", {
+    style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 6
+  });
+  const count = (value) => Number.isFinite(value) ? formatCount.format(value) : notRecorded;
+  const money = (value) => Number.isFinite(value) ? formatPrice.format(value / 1e6) : notRecorded;
+  const time = (value) => value || notRecorded;
+  const titleOf = (entry) => "v" + entry.version + " · " + entry.name;
+
+  function node(tag, value, cssClass) {
+    const element = document.createElement(tag);
+    if (value !== undefined) element.textContent = value;
+    if (cssClass) element.className = cssClass;
+    return element;
+  }
+
+  function labeledList(parent, title, values) {
+    if (!Array.isArray(values) || !values.length) return;
+    const list = node("ul");
+    values.forEach((value) => list.append(node("li", value)));
+    parent.append(node("h4", title), list);
+  }
+
+  function badge(status) {
+    const element = node("span", status, "tag");
+    element.dataset.state = status;
+    return element;
+  }
+
+  function releaseDetails(release) {
+    const panel = node("div", undefined, "ci-release-panel");
+    const columns = node("div", undefined, "ci-release-grid");
+    const usage = node("div");
+    const evidence = node("div");
+    labeledList(usage, "What you can do", release.changes);
+    usage.append(node("h4", "Supported conditions"), node("p", release.conditions));
+    labeledList(evidence, "Verification", release.verification);
+    labeledList(evidence, "Current limitations", release.limitations);
+    columns.append(usage, evidence);
+    panel.append(node("p", release.objective, "ci-release-lede"), columns);
+    if (release.next) panel.append(node("h4", "Next milestone"), node("p", release.next));
+    const learning = node("details", undefined, "ci-release-detail");
+    learning.append(node("summary", "What this release taught us"));
+    labeledList(learning, "Lessons", release.lessons);
+    labeledList(learning, "Planned improvements", release.improvements);
+    panel.append(learning);
+    return panel;
+  }
+
+  function renderReleases(data) {
+    const latest = data.releases.find((release) => release.version === data.latest_version);
+    if (!latest) throw new Error("Missing latest accepted release");
+    const host = byId("ci-latest-release");
+    const panel = releaseDetails(latest);
+    const heading = node("div", undefined, "ci-release-meta");
+    const released = node("time", latest.date);
+    released.dateTime = latest.date;
+    heading.append(badge("Accepted"), released);
+    panel.prepend(heading, node("h3", titleOf(latest)));
+    host.append(panel);
+    const previous = data.releases.filter((release) => release.version !== latest.version);
+    if (!previous.length) return;
+    const history = byId("ci-release-history");
+    history.append(node("h3", "Earlier accepted releases"));
+    previous.forEach((release) => {
+      const entry = node("details", undefined, "ci-release-detail");
+      entry.append(node("summary", titleOf(release) + " · " + release.date), releaseDetails(release));
+      history.append(entry);
+    });
+  }
+
+  function renderRoadmap(rows) {
+    const host = byId("ci-roadmap");
+    rows.forEach((row) => {
+      const entry = node("details", undefined, "ci-release-detail");
+      const title = node("summary", titleOf(row) + " ");
+      title.append(badge(row.status));
+      entry.append(title, node("p", row.outcome));
+      labeledList(entry, "Major capabilities", row.capabilities);
+      if (row.feasibility) entry.append(node("p", row.feasibility));
+      if (row.status === "Accepted") entry.open = true;
+      host.append(entry);
+    });
+  }
+
+  function renderMaturity(rows) {
+    const host = byId("ci-maturity");
+    rows.forEach((row) => {
+      const card = node("article", undefined, "card");
+      card.append(badge(row.status), node("h3", row.name), node("p", row.note));
+      host.append(card);
+    });
+  }
+
+  function metricTable(caption, rows) {
+    const table = node("table", undefined, "ci-release-table");
+    table.append(node("caption", caption));
+    const body = node("tbody");
+    rows.forEach(([label, value]) => {
+      const row = node("tr");
+      const name = node("th", label);
+      name.scope = "row";
+      row.append(name, node("td", value));
+      body.append(row);
+    });
+    table.append(body);
+    return table;
+  }
+
+  function metricCard(name, value) {
+    const card = node("div", undefined, "card");
+    card.append(node("div", value, "k"), node("div", name, "kl"));
+    return card;
+  }
+
+  function renderStages(stages) {
+    const host = node("div", undefined, "ci-release-stages");
+    if (!Array.isArray(stages) || !stages.length) return host;
+    const maximum = Math.max(1, ...stages.map((stage) => stage.estimated_micro_usd || 0));
+    host.append(node("h4", "Reported estimates by stage"));
+    stages.forEach((stage) => {
+      const text = stage.name + " · " + money(stage.estimated_micro_usd) + " · " + count(stage.invocations) + " invocations";
+      host.append(node("p", text));
+      if (Number.isFinite(stage.estimated_micro_usd)) {
+        const meter = node("meter");
+        meter.max = maximum;
+        meter.value = stage.estimated_micro_usd;
+        meter.setAttribute("aria-label", text);
+        host.append(meter);
+      }
+    });
+    return host;
+  }
+
+  function releaseEconomics(release) {
+    const m = release.metrics;
+    const entry = node("details", undefined, "ci-release-detail");
+    entry.append(node("summary", titleOf(release)));
+    if (!m) {
+      entry.append(node("p", "Release-level accounting is unavailable."));
+      return entry;
+    }
+    entry.append(metricTable("Measurement cutoff: " + time(m.cutoff), [
+      ["API-equivalent estimate", money(m.estimated_micro_usd)],
+      ["Actual invoice", money(m.actual_invoice_micro_usd)],
+      ["Unresolved reservation", money(m.reserved_micro_usd)],
+      ["Invocation admissions", count(m.invocations)],
+      ["Blocked attempts", count(m.blocked)],
+      ["Timeouts within blocked attempts", count(m.timeouts)],
+      ["Estimate records measured", count(m.estimates_measured) + " of " + count(m.observations)],
+      ["Token records measured", count(m.token_records) + " of " + count(m.observations)],
+      ["Input tokens", count(m.input_tokens)],
+      ["Output tokens", count(m.output_tokens)],
+      ["Cache-read tokens", count(m.cache_read_tokens)],
+      ["Cache-write tokens", count(m.cache_write_tokens)]
+    ]));
+    if (m.forecast) {
+      const f = m.forecast;
+      entry.append(metricTable(f.label || "Forecast comparison", [
+        ["Forecast invocations", count(f.invocations_low) + "–" + count(f.invocations_high)],
+        ["Recorded invocations", count(f.actual_invocations)],
+        ["Forecast API-equivalent estimate", money(f.estimated_low) + "–" + money(f.estimated_high)],
+        ["Reported API-equivalent estimate", money(f.actual_estimated_micro_usd)]
+      ]));
+    }
+    entry.append(renderStages(m.stage_costs));
+    return entry;
+  }
+
+  function renderEconomics(data) {
+    const summary = byId("ci-economics-summary");
+    const economics = data.economics;
+    summary.append(
+      metricCard("Cumulative known API-equivalent estimate", money(economics.project_estimate_micro_usd)),
+      metricCard("Actual invoiced amount", money(economics.actual_invoice_micro_usd)),
+      metricCard("Additional paid expenditure recorded", money(economics.additional_paid_micro_usd))
+    );
+    byId("ci-economics-cutoff").textContent = "Project measurement cutoff: " + time(economics.cutoff);
+    if (economics.note) {
+      const note = byId("ci-economics-note");
+      note.textContent = economics.note;
+      note.hidden = false;
+    }
+    const history = byId("ci-economics-history");
+    data.releases.forEach((release) => {
+      const entry = releaseEconomics(release);
+      if (release.version === data.latest_version) entry.open = true;
+      history.append(entry);
+    });
+  }
+
+  fetch("./release-snapshot.json")
+    .then((response) => {
+      if (!response.ok) throw new Error("Release record unavailable");
+      return response.json();
+    })
+    .then((data) => {
+      renderReleases(data);
+      renderRoadmap(data.roadmap);
+      renderMaturity(data.maturity);
+      renderEconomics(data);
+      byId("ci-release-status").hidden = true;
+    })
+    .catch(() => {
+      byId("ci-release-status").textContent = "The release record could not be loaded.";
+    });
+})();
+</script>
+<!-- End governed product projection -->
 <section id="capabilities"><h2>Capabilities</h2>
-<p class="lede">Status shows maturity of intent. None of these is delivered; development foundations are separate from sports capability.</p>
+<p class="lede">Explore the status of planned sports analytics below. The accepted recording foundation and the full roadmap appear above.</p>
 <p class="muted">Current stages: Envisioned &middot; Under investigation. Future stages: Experimental &middot; Validated &middot; In development &middot; Released.</p>
 <div class="grid" id="caps"></div>
 <h3>Roadmap</h3><ol class="steps" id="road"></ol></section>
 
 <section id="demonstrations"><h2>Demonstrations</h2>
-<div class="demo"><p><strong>Evidence will appear here.</strong></p><p>Once real, consented and verified results exist, they will be shown with their limits. Until then there are no simulated analytics, sample recordings or mock dashboards.</p></div></section>
+<div class="demo"><p><strong>Evidence will appear here.</strong></p><p>No application screenshot or recording has been approved for this update. The court illustration presents the concept.</p></div></section>
 
 <section id="economics"><h2>Economics</h2>
 <p class="note">Figures are known estimates with missing coverage. Measurements are kept distinct from invoices, human time and subscription cost. Missing actual cost, allocations, duration and human time are shown as not recorded, never as zero.</p>
@@ -82,7 +354,7 @@ footer{padding:30px 5vw;color:var(--mut);font-size:14px;border-top:1px solid var
 
 <section id="releases"><h2>Releases</h2>
 <ul class="tl"><li class="now"><span class="tag">Development release</span><h3>MVDO-01</h3><p id="rel">Foundation release for the development process. Details load from showcase data.</p></li>
-<li><span class="tag">Product release</span><h3>None yet</h3><p>No product release or sports capability has shipped.</p></li></ul></section>
+<li><span class="tag">Product release</span><h3><a href="#product-release">Accepted product releases</a></h3><p>Read the release history and limitations above.</p></li></ul></section>
 
 <section id="methodology"><h2>Methodology</h2>
 <p>Humans set direction and approve gates; specialised AI agents plan, build and verify; deterministic tools check and account for the work.</p>
@@ -94,7 +366,7 @@ footer{padding:30px 5vw;color:var(--mut);font-size:14px;border-top:1px solid var
 <section id="improvement"><h2>Improvement</h2>
 <p>Next: record cost and human time with full coverage, separate invoices from estimates, then test what ordinary footage can reliably show. Capabilities move forward only when evidence supports it.</p></section>
 </main>
-<footer>Local static candidate. Not published. No analytics, no external requests.</footer>
+<footer>Static portfolio. Published snapshots identify their measurement cutoff.</footer>
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)};
